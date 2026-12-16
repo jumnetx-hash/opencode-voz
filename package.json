@@ -1,0 +1,31 @@
+{
+  "name": "opencode-voz",
+  "version": "0.1.0",
+  "description": "Local text-to-speech plugin for OpenCode: reads the latest assistant reply aloud with Edge TTS (/voz).",
+  "type": "module",
+  "exports": {
+    ".": "./server.ts"
+  },
+  "files": [
+    "server.ts",
+    "speak.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tts",
+    "text-to-speech",
+    "edge-tts",
+    "accessibility"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jumnetx-hash/opencode-voz.git"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
