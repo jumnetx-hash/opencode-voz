@@ -29,6 +29,16 @@ Tested with OpenCode Desktop 2.5.1 on Windows.
 
 ## Installation
 
+### Install as a package (recommended)
+
+```sh
+opencode plugin add github:jumnetx-hash/opencode-voz
+```
+
+This installs the plugin from the repository and registers it in your global config. Python with `edge-tts` is still required (see Requirements).
+
+### Install as a local plugin
+
 1. Copy this folder to `%USERPROFILE%\.config\opencode\voice-plugin` (so it contains `server.ts` and `speak.py`).
 2. Register it in `%USERPROFILE%\.config\opencode\opencode.json`:
 
