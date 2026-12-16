@@ -29,7 +29,9 @@ Tested with OpenCode Desktop 2.5.1 on Windows.
 
 ## Installation
 
-### Install as a package (recommended)
+### Install as a package
+
+Requires `git` and access to GitHub.
 
 ```sh
 opencode plugin add github:jumnetx-hash/opencode-voz
